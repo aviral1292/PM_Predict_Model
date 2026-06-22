@@ -1,0 +1,21 @@
+City,Season,Sum of XGBoost
+Bhilai,Monsoon,0.9653
+Bhilai,Post-Monsoon,0.9896
+Bhilai,Pre-Monsoon,0.9742
+Bhilai,Winter,0.9661
+Bilaspur,Monsoon,0.9608
+Bilaspur,Post-Monsoon,0.9871
+Bilaspur,Pre-Monsoon,0.973
+Bilaspur,Winter,0.9696
+Korba,Monsoon,0.9851
+Korba,Post-Monsoon,0.9999
+Korba,Pre-Monsoon,0.9811
+Korba,Winter,0.98
+Raigarh,Monsoon,0.9366
+Raigarh,Post-Monsoon,0.9614
+Raigarh,Pre-Monsoon,0.9581
+Raigarh,Winter,0.9578
+Raipur,Monsoon,0.9688
+Raipur,Post-Monsoon,0.9845
+Raipur,Pre-Monsoon,0.974
+Raipur,Winter,0.9562

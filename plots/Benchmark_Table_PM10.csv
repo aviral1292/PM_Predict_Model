@@ -1,0 +1,6 @@
+City,DecTree,KNN,LinearReg,RandomForest,XGBoost
+Bhilai,1.00,0.89,0.60,0.99,0.92
+Bilaspur,1.00,0.78,0.24,0.97,0.90
+Korba,1.00,0.76,0.24,0.96,0.93
+Raigarh,1.00,0.80,0.51,0.97,0.90
+Raipur,1.00,0.90,0.58,0.99,0.91
